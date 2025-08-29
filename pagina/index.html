@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GioX</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <link rel="icon" type="" href="imagenes/logo.jpg">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="GioX Logo">
+        <img src="imagenes/logo.jpg" alt="Logo GioX" width="42" height="42" />
+        <span class="store-name">GioX</span>
+      </a>
+      <nav class="main-nav" id="main-nav" role="navigation" aria-label="Menú principal">
+        <a href="#">Inicio</a>
+        <a href="sobremi.html">Sobre mí</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-controls="main-nav" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="beats-grid" role="main">
+    <!-- Beat 1 -->
+    <article class="beat-card">
+      <img src="imagenes/mientras.jpg" alt="Mientras" loading="lazy" />
+      <h2>Mientras</h2>
+      <p class="genre">Jersey Club X Trap</p>
+      <audio class="audio-player" controls controlsList="nodownload" preload="none">
+        <source src="musica/Mientras.mp3" type="audio/mpeg" />
+        Tu navegador no soporta audio.
+      </audio>
+      <a href="https://wa.me/5215642732323?text=Hola%20GioX,%20quiero%20el%20beat%20Mientras" target="_blank" rel="noopener" class="beat-btn">Obtener este beat</a>
+    </article>
+
+    <!-- Beat 2 -->
+    <article class="beat-card">
+      <img src="imagenes/un polvaso.jpg" alt="Un Polvaso" loading="lazy" />
+      <h2>Un Polvaso</h2>
+      <p class="genre">House Belico</p>
+      <audio class="audio-player" controls controlsList="nodownload" preload="none">
+        <source src="musica/Un polvaso.mp3" type="audio/mpeg" />
+        Tu navegador no soporta audio.
+      </audio>
+      <a href="https://wa.me/5215642732323?text=Hola%20GioX,%20quiero%20el%20beat%20Un%20Polvaso" target="_blank" rel="noopener" class="beat-btn">Obtener este beat</a>
+    </article>
+
+    <!-- Beat 3 
+    <article class="beat-card">
+      <img src="beat3.jpg" alt="Beat Urban Groove" loading="lazy" />
+      <h2>Urban Groove</h2>
+      <p class="genre">R&B / Urban</p>
+      <audio class="audio-player" controls controlsList="nodownload" preload="none">
+        <source src="preview3.mp3" type="audio/mpeg" />
+        Tu navegador no soporta audio.
+      </audio>
+      <a href="https://wa.me/5215642732323?text=Hola%20GioX,%20quiero%20adquirir%20el%20beat%20Urban%20Groove" target="_blank" rel="noopener" class="beat-btn">Obtener este beat</a>
+    </article> -->
+  </main>
+  <footer class="site-footer" role="contentinfo">
+    <p>Todos derechos reservados para GioX 2025 ©</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
